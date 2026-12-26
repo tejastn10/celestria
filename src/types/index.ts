@@ -42,10 +42,10 @@ type AvailableBackground = {
 };
 
 export type {
-	EditorSettings,
+	AvailableBackground,
 	// ? Actual Editor Settings
 	AvailableFont,
-	AvailableTheme,
 	AvailableLanguage,
-	AvailableBackground,
+	AvailableTheme,
+	EditorSettings,
 };

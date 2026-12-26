@@ -36,10 +36,10 @@ const formatFileName = (fileName: string) => {
 };
 
 export {
-	getThemeById,
-	getLanguageById,
-	getFontById,
+	formatFileName,
 	getBackgroundById,
 	getBackgroundValue,
-	formatFileName,
+	getFontById,
+	getLanguageById,
+	getThemeById,
 };
